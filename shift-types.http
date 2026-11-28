@@ -1,0 +1,12 @@
+GET http://localhost:8080/api/shift-types
+
+### Nachtdienst anlegen
+POST http://localhost:8080/api/shift-types
+Content-Type: application/json
+
+{
+  "name": "Test",
+  "abbreviation": "T",
+  "defaultStart": "08:00",
+  "defaultEnd": "08:00"
+}
